@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uomo — Gianni Castaldini</title>
+  <meta name="description" content="Collezione Uomo Fall Winter 2025. Scopri i migliori brand maschili da Gianni Castaldini.">
+  <meta property="og:url" content="https://www.giannicastaldini.it/uomo.html">
+  <meta property="og:title" content="Uomo — Gianni Castaldini">
+  <meta property="og:description" content="Collezione Uomo Fall Winter 2025. Scopri i migliori brand maschili.">
+  <meta property="og:image" content="https://www.giannicastaldini.it/images/og-home.jpg">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.giannicastaldini.it/uomo.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .product-card__img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.6s ease;
+    }
+    .product-card:hover .product-card__img img {
+      transform: scale(1.04);
+    }
+  </style>
+  <style>
+    #snowflakes-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 9999;
+    }
+    .snowflake {
+      position: absolute;
+      top: -10px;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.85;
+      animation: fall linear infinite;
+    }
+    @keyframes fall {
+      0% {
+        transform: translateY(-10px) translateX(0) rotate(0deg);
+      }
+      100% {
+        transform: translateY(100vh) translateX(25px) rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo">Gianni Castaldini</a>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="storia.html">Storia</a></li>
+      <li><a href="donna.html">Donna</a></li>
+      <li><a href="uomo.html">Uomo</a></li>
+      <li><a href="brands.html">Brands</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>    <button class="nav__burger" aria-label="Apri menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav__mobile" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu di navigazione">
+    <a href="index.html">Home</a>
+    <a href="storia.html">Storia</a>
+    <a href="donna.html">Donna</a>
+    <a href="uomo.html">Uomo</a>
+    <a href="brands.html">Brands</a>
+    <a href="contatti.html">Contatti</a></div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero" style="background: linear-gradient(160deg, #0a0f1a 0%, #0a0a0a 100%);">
+    <div class="page-hero__inner">
+      <span class="page-hero__label">Collezione Fall Winter 2026 / 27</span>
+      <h1 class="page-hero__title"><em>Uomo</em></h1>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <div style="padding:5rem 2.5rem 3rem; max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:start;">
+    <div>
+      <span class="section__label reveal">Moda maschile</span>
+      <h2 class="section__title reveal">Il tuo<br><em>stile, definito</em></h2>
+    </div>
+    <p class="collection-intro__lead reveal">
+      La collezione uomo Fall Winter 2026 reinterpreta il guardaroba maschile con brand di riferimento internazionale. Da Barbour a Tommy Hilfiger, da Manuel Ritz a Antony Morato — eleganza e contemporaneità in ogni look.
+    </p>
+  </div>
+
+  <!-- BRAND TAGS -->
+  <div style="padding:0 2.5rem 3rem; max-width:1200px; margin:0 auto;">
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem;" class="reveal">
+      <span class="brands-alpha__item">Barbour</span>
+      <span class="brands-alpha__item">Tommy Hilfiger</span>
+      <span class="brands-alpha__item">Antony Morato</span>
+      <span class="brands-alpha__item">Manuel Ritz</span>
+      <span class="brands-alpha__item">Armani AX</span>
+      <span class="brands-alpha__item">Liu Jo Uomo</span>
+      <span class="brands-alpha__item">Mason's</span>
+      <span class="brands-alpha__item">Jeckerson</span>
+      <span class="brands-alpha__item">Roy Roger's</span>
+      <span class="brands-alpha__item">Refrigiwear</span>
+      <span class="brands-alpha__item">US Polo</span>
+      <span class="brands-alpha__item">Peuterey</span>
+      <span class="brands-alpha__item">MC2 Saint Barth</span>
+      <span class="brands-alpha__item">Sun68</span>
+      <span class="brands-alpha__item">K-Way</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS GRID -->
+  <div class="collection-grid">
+    <div class="collection-grid__inner">
+
+      <div class="product-card reveal">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-1.jpg" alt="Roy Roger's - Giacca denim" loading="lazy">
+        </div>
+        <div class="product-card__brand">Roy Roger's</div>
+        <div class="product-card__name">Giacca Denim Heritage</div>
+        <div class="product-card__cat">Outerwear · FW26</div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-1">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-manuel-ritz.jpg" alt="Manuel Ritz - Abito" loading="lazy">
+        </div>
+        <div class="product-card__brand">Manuel Ritz</div>
+        <div class="product-card__name">Abito Doppiopetto</div>
+        <div class="product-card__cat">Formalwear · FW26</div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-2">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-9.jpg" alt="White Sand - Giacca" loading="lazy">
+        </div>
+        <div class="product-card__brand">White Sand</div>
+        <div class="product-card__name">Giacca Jacquard</div>
+        <div class="product-card__cat">Outerwear · FW26</div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-4.jpg" alt="Saucony - Sneakers" loading="lazy">
+        </div>
+        <div class="product-card__brand">Saucony</div>
+        <div class="product-card__name">Sneaker Vintage Run</div>
+        <div class="product-card__cat">Calzature · FW26</div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-1">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-armani.jpg" alt="Armani AX - Blazer" loading="lazy">
+        </div>
+        <div class="product-card__brand">Armani AX</div>
+        <div class="product-card__name">Blazer Sartoriale</div>
+        <div class="product-card__cat">Giacche · FW26</div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-2">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-6.jpg" alt="MC2 Saint Barth - Felpa" loading="lazy">
+        </div>
+        <div class="product-card__brand">MC2 Saint Barth</div>
+        <div class="product-card__name">Felpa Sport Club</div>
+        <div class="product-card__cat">Knitwear · FW26</div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-7.jpg" alt="Roy Roger's - Denim jacket" loading="lazy">
+        </div>
+        <div class="product-card__brand">Roy Roger's</div>
+        <div class="product-card__name">Denim Jacket Dark</div>
+        <div class="product-card__cat">Denim · FW26</div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-1">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-8.jpg" alt="Sun68 - Sneakers" loading="lazy">
+        </div>
+        <div class="product-card__brand">Sun68</div>
+        <div class="product-card__name">Sneaker Multicolor</div>
+        <div class="product-card__cat">Calzature · FW26</div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-2">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-roy-rogers.jpg" alt="Roy Roger's - Giacca lavoro denim" loading="lazy">
+        </div>
+        <div class="product-card__brand">Roy Roger's</div>
+        <div class="product-card__name">Giacca Lavoro 70th Denim</div>
+        <div class="product-card__cat">Denim · FW26</div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-2.jpg" alt="Mason's - Pantaloni cargo" loading="lazy">
+        </div>
+        <div class="product-card__brand">Mason's</div>
+        <div class="product-card__name">Pantaloni Cargo</div>
+        <div class="product-card__cat">Pantaloni · FW26</div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-1">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-11.jpg" alt="Barbour - Giacca outdoor" loading="lazy">
+        </div>
+        <div class="product-card__brand">Barbour</div>
+        <div class="product-card__name">Giacca Outdoor Heritage</div>
+        <div class="product-card__cat">Outerwear · FW26</div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-2">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-13.jpg" alt="Antony Morato - Camicia" loading="lazy">
+        </div>
+        <div class="product-card__brand">Antony Morato</div>
+        <div class="product-card__name">Camicia Fantasia</div>
+        <div class="product-card__cat">Camicie · FW26</div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-5.jpg" alt="Tommy Hilfiger - Blazer" loading="lazy">
+        </div>
+        <div class="product-card__brand">Tommy Hilfiger</div>
+        <div class="product-card__name">Blazer con Polo</div>
+        <div class="product-card__cat">Giacche · FW26</div>
+      </div>
+
+      <!--Questa foto manca, fattela dare e sistema anche la descrizione-->
+      <div class="product-card reveal reveal-delay-1">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-14.jpg" alt="Jeckerson - Giacca in pelle" loading="lazy">
+        </div>
+        <div class="product-card__brand">Jeckerson</div>
+        <div class="product-card__name">Giacca in Pelle</div>
+        <div class="product-card__cat">Outerwear · FW26</div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-2">
+        <div class="product-card__img">
+          <img src="images/uomo/uomo-15.jpg" alt="K-Way - Giacca bomber" loading="lazy">
+        </div>
+        <div class="product-card__brand">K-Way</div>
+        <div class="product-card__name">Bomber Tecnico</div>
+        <div class="product-card__cat">Outerwear · FW26</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CTA DONNA -->
+  <section class="section-grey" style="text-align:center;">
+    <div class="reveal">
+      <span class="section__label">Scopri anche</span>
+      <h2 class="section__title" style="margin-bottom:2rem;">Collezione <em>Donna</em></h2>
+      <a href="donna.html" style="display:inline-flex; align-items:center; gap:0.75rem; font-size:0.7rem; font-weight:600; letter-spacing:0.15em; text-transform:uppercase; color:var(--black); border-bottom:1px solid var(--black); padding-bottom:4px;">
+        Vai alla collezione donna
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__brand">Gianni Castaldini</div>
+        <p class="footer__tagline">Un punto di riferimento per lo shopping di tendenza, qualità ed eleganza alle porte di Parma.</p>
+      </div>
+      <div>
+        <div class="footer__heading">Navigazione</div>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="storia.html">Storia</a></li>
+          <li><a href="donna.html">Donna</a></li>
+          <li><a href="uomo.html">Uomo</a></li>
+          <li><a href="brands.html">Brands</a></li>
+          <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__heading">Seguici</div>
+        <ul class="footer__links">
+          <li><a href="https://www.youtube.com/channel/UCdD481FSePjKPBUwFDtWTSA" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://www.instagram.com/gianni_castaldini/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.facebook.com/GianniCastaldiniParma/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__legal">
+        C.F. P.IVA 00914960349 &nbsp;|&nbsp; RAG.SOC.: GIANNI CASTALDINI SRL &nbsp;|&nbsp; REA: PR - 153770 &nbsp;|&nbsp; CAPITALE SOCIALE: € 100.000<br>
+        <a href="privacy.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a> &nbsp;|&nbsp;
+        <a href="cookie-policy.pdf" target="_blank" rel="noopener noreferrer">Cookie Policy</a>
+      </p>
+      <p class="footer__legal">&copy; 2026 Gianni Castaldini</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Snowflake animation
+    (function() {
+      const container = document.createElement('div');
+      container.id = 'snowflakes-container';
+      document.body.appendChild(container);
+
+      const flakeCount = 70;
+      for (let i = 0; i < flakeCount; i++) {
+        const flake = document.createElement('div');
+        flake.className = 'snowflake';
+
+        // Random size
+        const size = Math.random() * 3 + 3; // 3-6px
+        flake.style.width = `${size}px`;
+        flake.style.height = `${size}px`;
+
+        // Random starting position
+        flake.style.left = `${Math.random() * 100}vw`;
+
+        // Random animation duration and delay
+        const duration = Math.random() * 3 + 2; // 2-5 seconds
+        flake.style.animationDuration = `${duration}s`;
+        flake.style.animationDelay = `${Math.random() * duration}s`;
+
+        container.appendChild(flake);
+      }
+    })();
+  </script>
+</body>
+</html>

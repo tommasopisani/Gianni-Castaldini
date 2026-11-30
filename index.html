@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gianni Castaldini — Moda e Stile a Parma</title>
+  <meta name="description" content="Gianni Castaldini — Un punto di riferimento per lo shopping di tendenza a Parma. Fall Winter 2025 collection.">
+  <meta property="og:url" content="https://www.giannicastaldini.it/">
+  <meta property="og:title" content="Gianni Castaldini — Moda e Stile a Parma">
+  <meta property="og:description" content="Gianni Castaldini — Un punto di riferimento per lo shopping di tendenza a Parma.">
+  <meta property="og:image" content="https://www.giannicastaldini.it/images/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <link rel="canonical" href="https://www.giannicastaldini.it/">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="favicon-512.png">  <link rel="stylesheet" href="css/style.css">
+  <style>
+    #snowflakes-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 9999;
+    }
+    .snowflake {
+      position: absolute;
+      top: -10px;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.85;
+      animation: fall linear infinite;
+    }
+    @keyframes fall {
+      0% {
+        transform: translateY(-10px) translateX(0) rotate(0deg);
+      }
+      100% {
+        transform: translateY(100vh) translateX(25px) rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo">Gianni Castaldini</a>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="storia.html">Storia</a></li>
+      <li><a href="donna.html">Donna</a></li>
+      <li><a href="uomo.html">Uomo</a></li>
+      <li><a href="brands.html">Brands</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>    <button class="nav__burger" aria-label="Apri menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="nav__mobile" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu di navigazione">
+    <a href="index.html">Home</a>
+    <a href="storia.html">Storia</a>
+    <a href="donna.html">Donna</a>
+    <a href="uomo.html">Uomo</a>
+    <a href="brands.html">Brands</a>
+    <a href="contatti.html">Contatti</a></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__bg"></div>
+  <div class="hero__content" style="display:flex; align-items:center; justify-content:space-between; gap:3rem; width:100%; max-width:1200px; padding:0 2.5rem;">
+    <div style="flex:1; text-align:left; padding-bottom:7rem;">
+      <span class="hero__season reveal">Fall Winter 2026 / 27</span>
+      <h1 class="hero__title reveal reveal-delay-1">
+        Gianni<br><em>Castaldini</em>
+      </h1>
+      <p class="hero__subtitle reveal reveal-delay-2">Eleganza · Qualità · Stile</p>
+      <a href="https://www.youtube.com/channel/UCdD481FSePjKPBUwFDtWTSA"
+         target="_blank" rel="noopener noreferrer"
+         class="hero__cta reveal reveal-delay-3">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+          <polygon points="5,3 19,12 5,21"/>
+        </svg>
+        Guarda il nostro canale YouTube
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS -->
+<section class="press">
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:2.5rem; align-items:center; margin-bottom:3rem;">
+    <div class="press__header reveal">
+      <span class="section__label">Rassegna stampa</span>
+      <h2 class="section__title">Dicono di <em>noi</em></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <img src="images/immagineStoria2.png" alt="Gianni Castaldini"
+           style="width:100%; max-height:340px; object-fit:cover; object-position:center top; display:block;">
+    </div>
+  </div>
+  <div class="press__grid">
+    <article class="press__card reveal">
+      <span class="press__source">Corriere dell'Economia</span>
+      <h3>Euro Torri, quando lo shopping diventa unico per la qualità e l'eleganza dell'offerta</h3>
+      <p>L'alta qualità delle insegne e dei negozi rendono il centro commerciale, fondato da Gianni Castaldini, un punto di riferimento per lo shopping di tendenza, oltre a rassegne, spettacoli ed eventi a tema.</p>
+    </article>
+    <article class="press__card reveal reveal-delay-1">
+      <span class="press__source">Adnkronos</span>
+      <h3>Euro Torri, molto di più di un centro commerciale: la scommessa vinta da Gianni Castaldini</h3>
+      <p>Unire il dinamismo commerciale di una città e la qualità delle firme dei suoi negozi storici in un'unica location? Non è shopping utopia, ma la scommessa vinta alle porte di Parma da Gianni Castaldini.</p>
+    </article>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="collections">
+  <div class="collections__header reveal">
+    <span class="section__label">Nuove collezioni</span>
+    <h2 class="section__title">La moda,<br><em>al femminile e al maschile</em></h2>
+    <p class="section__lead" style="margin-top:1rem;">Scopri le collezioni Fall Winter 2026 selezionate tra i migliori brand internazionali.</p>
+  </div>
+  <div class="collections__grid">
+    <a href="donna.html" class="col-card reveal">
+      <div class="col-card__img" style="background: linear-gradient(135deg, rgba(26,31,26,0.85) 0%, rgba(26,18,16,0.65) 100%), url('images/donna/DONNA.jpg') center/cover no-repeat;"></div>
+      <div class="col-card__overlay">
+        <span class="col-card__label">Collezione FW26</span>
+        <h3 class="col-card__title">Donna</h3>
+        <span class="col-card__link">
+          Scopri
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </span>
+      </div>
+    </a>
+    <a href="uomo.html" class="col-card reveal reveal-delay-1">
+      <div class="col-card__img" style="background: linear-gradient(135deg, rgba(26,31,42,0.85) 0%, rgba(16,18,24,0.65) 100%), url('images/uomo/UOMO.jpg') center/cover no-repeat;"></div>
+      <div class="col-card__overlay">
+        <span class="col-card__label">Collezione FW26</span>
+        <h3 class="col-card__title">Uomo</h3>
+        <span class="col-card__link">
+          Scopri
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </span>
+      </div>
+    </a>
+  </div>
+</section>
+
+  <!-- BRANDS PREVIEW -->
+  <section class="brands">
+    <div class="brands__header reveal">
+      <span class="section__label">I nostri brand</span>
+      <h2 class="section__title">Oltre <em>60 brand</em><br>internazionali</h2>
+      <div class="divider"></div>
+      <p class="section__lead" style="margin-top:1rem;">Una selezione esclusiva dei migliori marchi della moda internazionale.</p>
+    </div>
+    <div class="brands__grid reveal">
+      <span class="brand-item">Alea</span>
+      <span class="brand-item">American Vintage</span>
+      <span class="brand-item">Antony Morato</span>
+      <span class="brand-item">Armani AX</span>
+      <span class="brand-item">Barbour</span>
+      <span class="brand-item">Blundstone</span>
+      <span class="brand-item">Calvin Klein</span>
+      <span class="brand-item">Ciesse Piumini</span>
+      <span class="brand-item">Don The Fuller</span>
+      <span class="brand-item">Fred Mello</span>
+      <span class="brand-item">Gallo</span>
+      <span class="brand-item">Guess</span>
+      <span class="brand-item">Jeckerson</span>
+      <span class="brand-item">Liu Jo</span>
+      <span class="brand-item">Manuel Ritz</span>
+      <span class="brand-item">Mason's</span>
+      <span class="brand-item">P448</span>
+      <span class="brand-item">Pepe Jeans</span>
+      <span class="brand-item">Peuterey</span>
+      <span class="brand-item">Refrigiwear</span>
+      <span class="brand-item">Replay</span>
+      <span class="brand-item">Roy Roger's</span>
+      <span class="brand-item">Saucony</span>
+      <span class="brand-item">Scotch &amp; Soda</span>
+      <span class="brand-item">Superdry</span>
+      <span class="brand-item">Tommy Hilfiger</span>
+      <span class="brand-item">US Polo</span>
+      <span class="brand-item">White Sand</span>
+      <span class="brand-item">Woolrich</span>
+      <span class="brand-item" style="cursor:pointer;">
+        <a href="brands.html" style="color:var(--gold); letter-spacing:inherit;">+ tutti i brand →</a>
+      </span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-inner">
+      #GianniCastaldini &nbsp;·&nbsp; #AutunnoInverno2526 &nbsp;·&nbsp; #Donna &nbsp;·&nbsp; #Uomo &nbsp;·&nbsp; #EuroTorri &nbsp;·&nbsp; #Parma &nbsp;·&nbsp; #FallWinter2025 &nbsp;·&nbsp; #GianniCastaldini &nbsp;·&nbsp; #AutunnoInverno2526 &nbsp;·&nbsp; #Donna &nbsp;·&nbsp; #Uomo &nbsp;·&nbsp; #EuroTorri &nbsp;·&nbsp; #Parma &nbsp;·&nbsp; #FallWinter2025 &nbsp;·&nbsp;
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__brand">Gianni Castaldini</div>
+        <p class="footer__tagline">Un punto di riferimento per lo shopping di tendenza, qualità ed eleganza alle porte di Parma.</p>
+      </div>
+      <div>
+        <div class="footer__heading">Navigazione</div>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="storia.html">Storia</a></li>
+          <li><a href="donna.html">Donna</a></li>
+          <li><a href="uomo.html">Uomo</a></li>
+          <li><a href="brands.html">Brands</a></li>
+          <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__heading">Seguici</div>
+        <ul class="footer__links">
+          <li><a href="https://www.youtube.com/channel/UCdD481FSePjKPBUwFDtWTSA" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://www.instagram.com/gianni_castaldini/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.facebook.com/GianniCastaldiniParma/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__legal">
+        C.F. P.IVA 00914960349 &nbsp;|&nbsp; RAG.SOC.: GIANNI CASTALDINI SRL &nbsp;|&nbsp; REA: PR - 153770 &nbsp;|&nbsp; CAPITALE SOCIALE: € 100.000<br>
+        <a href="privacy.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a> &nbsp;|&nbsp;
+        <a href="cookie-policy.pdf" target="_blank" rel="noopener noreferrer">Cookie Policy</a>
+      </p>
+      <p class="footer__legal">&copy; 2025 Gianni Castaldini</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Snowflake animation
+    (function() {
+      const container = document.createElement('div');
+      container.id = 'snowflakes-container';
+      document.body.appendChild(container);
+
+      const flakeCount = 70;
+      for (let i = 0; i < flakeCount; i++) {
+        const flake = document.createElement('div');
+        flake.className = 'snowflake';
+
+        // Random size
+        const size = Math.random() * 3 + 3; // 3-6px
+        flake.style.width = `${size}px`;
+        flake.style.height = `${size}px`;
+
+        // Random starting position
+        flake.style.left = `${Math.random() * 100}vw`;
+
+        // Random animation duration and delay
+        const duration = Math.random() * 3 + 2; // 2-5 seconds
+        flake.style.animationDuration = `${duration}s`;
+        flake.style.animationDelay = `${Math.random() * duration}s`;
+
+        container.appendChild(flake);
+      }
+    })();
+  </script>
+</body>
+</html>
